@@ -1,0 +1,117 @@
+*{
+    div{
+        border: 2px solid black;
+    }
+}
+.main{
+    display: flex;
+    max-width: 700px;
+    height: 700px;
+    flex-direction: column;
+
+}
+.top{
+    display: flex;
+    flex: 1;
+    .top1{
+        display: flex;
+        flex: 3;
+    }
+.t1{
+        display: flex;
+        flex: 1;
+        flex-direction: row;
+        justify-content: space-between;
+        margin: 70px;
+        padding: 70px;
+
+       .t2{
+        display: flex;
+        flex: 1; 
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: center;
+        height: 30px;
+        width: 30px;
+       }
+       .t3{
+        display: flex;
+        flex: 2;
+        flex-direction: row;
+        align-items: center;
+        margin: 70px;
+        padding: 10px;
+       }
+       .t4{
+        display: flex;
+       flex: 3;
+        flex-direction: column;
+       
+        margin: 70px;
+        padding: 10px;
+       }
+       .t5{
+        display: flex;
+        flex: 4;
+        flex-direction: column;
+        margin: 70px;
+        padding: 10px;
+       }
+        
+        
+    }
+    .
+}
+.middle{
+    display: flex;
+    flex: 1;
+}
+.bottom{
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    .bot1{
+        display: flex;
+        flex: 
+        flex-direction: row;
+        align-items: center;
+        margin: 20px;
+        padding: 5px;
+        justify-content: space-between;
+        .b1{
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            align-items: center;
+            margin: 30px;
+            padding: 40px;
+            flex-direction: column;
+            .bt{
+                display: flex;
+                flex: 1; 
+                flex-direction: column;
+                       }
+                       .bb{
+                        display: flex;
+                        flex: 1;
+                    
+                       }
+        }
+         .b2{
+            display: flex;
+            flex: 1;
+            flex-direction: row;
+            align-items: center;
+            margin: 50px;
+            padding: 40px;
+        }
+        .b3{
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            align-items: center;
+            margin: 50px;
+            padding: 40px;
+        }
+    }
+}

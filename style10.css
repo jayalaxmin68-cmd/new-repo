@@ -1,0 +1,50 @@
+*{
+    div{
+        border: 1px solid black;
+    }
+}
+.main{
+    display: flex;
+    max-width: 500px;
+    height: 500px;
+    flex-direction: column;
+
+}
+.cont1{
+    display: flex;
+    flex: 2;
+}
+.cont2{
+    display: flex;
+    flex: 2;
+}
+.cont3{
+    display: flex;
+    flex: 5;
+    justify-content: space-between;
+    flex-direction: row;
+    .div1{
+        display: flex;
+        flex: 1;
+        align-items: right;
+        margin: 20px 0.1px;
+        padding: 0.1px;
+    }
+    .div2{
+        display: flex;
+        flex: 1;
+        margin: 20px;
+        padding: 20px;
+    }
+    .div3{
+        display: flex;
+        flex: 1;
+        align-items: right;
+        margin: 20px 0.1px;
+        padding: 20px; 
+    }
+}
+.cont4{
+    display: flex;
+    flex: 2;
+}

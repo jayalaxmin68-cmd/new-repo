@@ -1,0 +1,67 @@
+*{
+    div{
+        font-family:Arial, sans-serif ;
+    }
+}
+.container{
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+.box{
+    height: 100px;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    text-align: center;
+}
+.box1{
+    background-color: yellow;
+}
+.box2{
+    background-color: skyblue;
+}
+.box3{
+    background-color: brown;font-size: 30px;
+}
+.box4{
+    background-color: rgb(157, 165, 42);
+}
+.box5{
+    background-color: rgb(42, 116, 165);font-size: 30px;
+}
+.box6{
+    background-color: rgb(108, 66, 66);
+}
+.box7{
+    background-color: rgb(153, 165, 42);font-size: 30px;
+}
+.box8{
+    background-color: rgb(75, 165, 42);
+}
+.box9{
+    background-color: rgb(101, 42, 165);
+}
+.box10{
+    background-color: rgb(165, 42, 165);font-size: 30px;
+}
+.box11{
+    background-color: blue;
+}
+.box12{
+    background-color: brown;
+}
+.box13{
+    background-color: rgb(130, 165, 42);
+}
+.box14{
+    background-color: rgb(114, 165, 42);
+}
+
